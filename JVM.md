@@ -24,6 +24,8 @@
   
   ParNew CMS
 * 类加载机制
+
+  * classLoader、类加载过程、双亲委派（破坏双亲委派）、模块化（osgi）
 * javac 前期编译优化
 
   * 解语法糖、解析与填充符号表、语义分析与字节码生成
@@ -39,3 +41,7 @@
 * JIT运行时编译优化
 * class文件结构
 * Java内存模型
+* jvm常用参数已经调优
+* jvm性能监控与故障处理工具
+
+  * jps, jstack, jmap、jstat, jconsole, jinfo, jhat, javap, btrace、TProfiler
