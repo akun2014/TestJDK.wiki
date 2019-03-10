@@ -28,11 +28,26 @@
 + MethodBeforeAdviceInterceptor
 + ThrowsAdviceInterceptor
 
-## ReflectiveMethodInvocation
+## AopProxyFactory
 
-## InterceptorAndDynamicMethodMatcher
++ DefaultAopProxyFactory
 
-## AopProxy
+## AopProxy  完成对目标方法的代理
 
-+ JdkDynamicAopProxy
-+ JdkDynamicAopProxy
++ JdkDynamicAopProxy 
+
+   > ReflectiveMethodInvocation  完成对拦截器链的调用
+
++ CglibAopProxy
+
+   > CglibMethodInvocation 完成对拦截器链的调用
+
+## AdvisorChainFactory
+
++ DefaultAdvisorChainFactory
+
+## AdvisorAdapter
+
++ AfterReturningAdviceAdapter
++ MethodBeforeAdviceAdapter
++ ThrowsAdviceAdapter
