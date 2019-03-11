@@ -1,6 +1,6 @@
 1. 资源定位 
 
-   由ResourceLoan通过统一的Resource接口来完成。常用的Resource实现 [ResourceTest](https://github.com/akun2014/TestJDK/blob/master/src/main/java/com/gk/spring/ioc/ResourceTest.java)
+   由ResourceLoader通过统一的Resource接口来完成。常用的Resource实现 [ResourceTest](https://github.com/akun2014/TestJDK/blob/master/src/main/java/com/gk/spring/ioc/ResourceTest.java)
 
 2. 资源载入、解析 
 
