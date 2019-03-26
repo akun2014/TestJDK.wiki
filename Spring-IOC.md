@@ -1,4 +1,8 @@
 
+# Spring IOC
+
+## Spring IOC容器初始化
+
 1. 资源定位
 
    由ResourceLoader通过统一的Resource接口来完成。常用的Resource实现 [ResourceTest](https://github.com/akun2014/TestJDK/blob/master/src/main/java/com/gk/spring/ioc/ResourceTest.java)
@@ -11,10 +15,17 @@ ClassPathBeanDefinitionScanner用于处理注解Bean定义
    [BeanDefinitionReaderTest](https://github.com/akun2014/TestJDK/blob/master/src/main/java/com/gk/spring/ioc/BeanDefinitionReaderTest.java) [BeanDefinitionTest](https://github.com/akun2014/TestJDK/blob/master/src/main/java/com/gk/spring/ioc/BeanDefinitionTest.java)
 
 3. BeanDefinition注册
-   
+
    把载入过程中解析得到的BeanDefinition向IOC容器支持
    具体实现见 BeanDefinitionRegistry DefaultListableBeanFactory
-4. 依赖注入  BeanWrapper
+
+## Spring IOC容器的依赖注入
+
+1. 依赖注入  BeanWrapper
+
+   + bean的实例化
+   + 参数解析
+   + 依赖关系处理
 
 ![applicationContext类继承](https://github.com/akun2014/TestJDK/blob/master/docs/spring/ioc/SpringIoc.png)
 
