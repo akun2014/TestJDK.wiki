@@ -27,6 +27,7 @@ mac用户下命令行包管理神器。安装 MySQL Redis Tomcat等开发组件�
 ## Intellij平台
 
 -  EasyCode
+
 在项目初期，表设计完成后需要根据表来写对应的Restful接口，service接口，CRUD接口等。有没有可以工具帮我完成初始代码的生成，那EasyCode可以帮助你。
 
 ## API管理
