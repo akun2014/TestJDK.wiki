@@ -12,7 +12,13 @@ head tail more less cat
 
 文本处理
 
-grep awk sed sort wc unique cut diff tr  ps top
+grep
+
+ awk
+
+ pattern-directed scanning and processing language
+
+sed sort wc unique cut diff tr  ps top
 
 网络相关
 
