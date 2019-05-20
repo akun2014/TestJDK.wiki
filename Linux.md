@@ -4,7 +4,7 @@
 
 查找
 
-find local
+find locate
 
 文本查看
 
@@ -18,7 +18,9 @@ grep
 
  pattern-directed scanning and processing language
 
-sed sort wc unique cut diff tr  ps top
+ sed 
+ stream editor
+sort wc unique cut diff tr  ps top
 
 网络相关
 
@@ -26,4 +28,4 @@ netstat
 
 其他
 
-history mv cp mkdir alias du
+history mv cp mkdir alias du kill pwd  ifconfig tar gzip
