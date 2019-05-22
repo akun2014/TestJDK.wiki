@@ -19,7 +19,9 @@ grep
  pattern-directed scanning and processing language
 
  sed 
+
  stream editor
+ 
 sort wc unique cut diff tr  ps top
 
 网络相关
